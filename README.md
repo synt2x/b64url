@@ -1,9 +1,11 @@
-# b64url
+# 🔐 b64url
 
 [![CI](https://github.com/synt2x/b64url/actions/workflows/ci.yml/badge.svg)](https://github.com/synt2x/b64url/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-A tiny CLI that encodes and decodes **URL-safe Base64** (RFC 4648 §5). Two commands, no dependencies, no network, no surprises.
+**English** · [Русский](README.ru.md)
+
+🔐 A tiny CLI that encodes and decodes **URL-safe Base64** (RFC 4648 §5). Two commands, no dependencies, no network, no surprises.
 
 ```
 $ b64url "hello"
@@ -13,7 +15,7 @@ $ b64unurl aGVsbG8=
 hello
 ```
 
-## Install
+## 🚀 Install
 
 Python 3.10+ and nothing else.
 
@@ -38,7 +40,7 @@ b64url --version
 
 Or run it in place: `python3 b64url.py --help`.
 
-## Commands
+## 🧪 Commands
 
 | Command | What it does |
 | --- | --- |
@@ -54,14 +56,14 @@ python3 b64url.py encode "hello"
 python3 b64url.py decode aGVsbG8=
 ```
 
-### Padding
+### 🔧 Padding
 
 `--no-pad` has two jobs:
 
 - when encoding, it strips `=` from the output;
 - when decoding, it adds `=` back before decoding.
 
-## Examples
+## 💡 Examples
 
 ```bash
 # 1. Plain encode with padding
@@ -87,7 +89,7 @@ b64unurl "0J_RgNC40LLQtdGCLCDQvNC40YAh"   # Привет, мир!
 b64url ""                          # (empty output)
 ```
 
-## Exit codes
+## 🚦 Exit codes
 
 | Code | Meaning |
 | --- | --- |
@@ -97,7 +99,7 @@ b64url ""                          # (empty output)
 
 Invalid input is reported on stderr and never printed to stdout.
 
-## Development
+## 🧰 Development
 
 ```bash
 python -m pytest -q     # or: make test
@@ -105,6 +107,6 @@ python -m pytest -q     # or: make test
 
 Tests live in `tests/` and cover the happy path, missing padding, invalid characters, non-UTF-8 bytes, empty input and stdin handling.
 
-## License
+## 📄 License
 
 MIT. See [LICENSE](LICENSE).
