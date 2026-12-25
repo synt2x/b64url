@@ -3,7 +3,6 @@
 [![CI](https://github.com/synt2x/b64url/actions/workflows/ci.yml/badge.svg)](https://github.com/synt2x/b64url/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**English** · [Русский](README.ru.md)
 
 🔐 A tiny CLI that encodes and decodes **URL-safe Base64** (RFC 4648 §5). Two commands, no dependencies, no network, no surprises.
 
