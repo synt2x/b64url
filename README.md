@@ -83,8 +83,8 @@ printf 'hello\n' | b64url
 More:
 
 ```bash
-b64url "Привет, мир!"              # 0J_RgNC40LLQtdGCLCDQvNC40YAh
-b64unurl "0J_RgNC40LLQtdGCLCDQvNC40YAh"   # Привет, мир!
+b64url "Hello, world!"
+b64unurl "SGVsbG8sIHdvcmxkIQ=="   # Hello, world!
 b64url ""                          # (empty output)
 ```
 
